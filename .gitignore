@@ -1,0 +1,20 @@
+# 本地个人保存的方案数据（含隐私，严禁上传）
+data/schemes.json
+data/*.json.tmp
+
+# Python 字节码与缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 构建与打包产物
+dist/
+build/
+*.spec
+*.zip
+
+# 系统与编辑器杂项
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
